@@ -34,6 +34,19 @@
 
 <hr>
 
+<h2 align="center">📊 Live Interactive Dashboards</h2>
+<p align="center">
+  <a href="https://edwinmejiamarin.github.io/olist-ecommerce-case-study/"><b>Olist E-Commerce</b></a> — growth, RFM &amp; delivery experience
+  &nbsp;·&nbsp;
+  <a href="https://edwinmejiamarin.github.io/Fraud-dashboard-powerbi-python-sql/"><b>Card Fraud Analytics</b></a> — 13.3M transactions
+  &nbsp;·&nbsp;
+  <a href="https://edwinmejiamarin.github.io/pizza-sales-sql-server-powerbi/"><b>Pizza Sales</b></a> — demand peaks &amp; menu mix
+  <br>
+  <sub>Interactive static demos hosted on GitHub Pages — no installation required.</sub>
+</p>
+
+<hr>
+
 <h2 align="center">🛠️ Languages & Frameworks & Tools & Abilities 🛠️</h2>
 <br>
 <p align="center">
