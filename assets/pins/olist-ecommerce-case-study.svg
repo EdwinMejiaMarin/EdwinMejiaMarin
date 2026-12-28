@@ -13,8 +13,8 @@
   </g>
   <text x="42" y="31" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#61dafb">olist-ecommerce-case-study</text>
   <text x="20" y="53" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#e6edf3">
-    <tspan x="20" dy="0">E-commerce case study: PostgreSQL, SQL</tspan>
-    <tspan x="20" dy="16">analytics, RFM &amp; hypothesis testing.</tspan>
+    <tspan x="20" dy="0">99K orders: RFM, growth &amp; delivery-SLA</tspan>
+    <tspan x="20" dy="16">analysis with PostgreSQL, SQL &amp; Python.</tspan>
   </text>
   <line x1="20" y1="84" x2="380" y2="84" stroke="#61dafb" stroke-opacity="0.18"/>
   <circle cx="26" cy="99" r="4.5" fill="#336791"/>
