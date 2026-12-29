@@ -1,5 +1,7 @@
 <img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=EdwinMejiaMarin.EdwinMejiaMarin" alt="Profile visitors">
 
+<p align="center">?? <b>English</b> | <a href="README.es.md">Espa?ol</a></p>
+
 <h1 align="center">
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=61DAFB&center=true&vCenter=true&width=600&lines=Hello%2C+There!+%F0%9F%91%8B;I%27m+Edwin+Mej%C3%ADa;Data+Analyst+%7C+Data+Science;Turning+data+into+decisions+%F0%9F%93%8A" alt="Typing header: Hello, There! I'm Edwin Mejía. Data Analyst | Data Science. Turning data into decisions.">
