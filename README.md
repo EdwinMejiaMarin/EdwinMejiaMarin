@@ -1,10 +1,10 @@
 <img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=EdwinMejiaMarin.EdwinMejiaMarin" alt="Profile visitors">
 
-<p align="center">?? <b>English</b> | <a href="README.es.md">Espa?ol</a></p>
+<p align="center">🌐 <b>English</b> | <a href="README.es.md">Español</a></p>
 
 <h1 align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=61DAFB&center=true&vCenter=true&width=600&lines=Hello%2C+There!+%F0%9F%91%8B;I%27m+Edwin+Mej%C3%ADa;Data+Analyst+%7C+Data+Science;Turning+data+into+decisions+%F0%9F%93%8A" alt="Typing header: Hello, There! I'm Edwin Mejía. Data Analyst | Data Science. Turning data into decisions.">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=61DAFB&center=true&vCenter=true&width=700&lines=Hi%2C+I%27m+Edwin+Mej%C3%ADa+%F0%9F%91%8B;I+like+programming+%26+astrophysics;Data+Analysis+%C2%B7+Machine+Learning+%C2%B7+Data+Engineering" alt="Hi, I'm Edwin Mejía. I like programming and astrophysics. Data Analysis, Machine Learning, Data Engineering.">
   </a>
 </h1>
 
@@ -18,18 +18,15 @@
 <br>
 
 <p align="center">
-  Hi, I'm <b>Edwin Mejía</b> — a <b>Data Analyst / Data Science</b> enthusiast who turns raw data into clear insights, reliable pipelines and decision-ready dashboards.
+  Hi, I'm <b>Edwin Mejía</b>.
+  <br>
+  I like programming, astrophysics, data analysis, machine learning and data engineering.
   <br>
   <br>
-  🔭 I’m currently building end-to-end data projects with Python, SQL, dbt, Snowflake, Apache Airflow and Power BI
+  <b>Tools:</b> Python · pandas · SQL · PostgreSQL · MySQL · SQL Server · Snowflake · dbt · Apache Airflow · Power BI · scikit-learn · PyTorch · Docker · Git
   <br>
-  🌱 I’m currently exploring AI-assisted analytics: RAG and text-to-SQL with Gemini and the OpenAI SDK
   <br>
-  💼 I’ve built projects across fraud analytics, churn prediction, e-commerce and sales analytics
-  <br>
-  💬 Ask me about Python, pandas, SQL, dbt, Apache Airflow, Snowflake, Power BI or machine learning
-  <br>
-  👯 I’m looking to collaborate on data analysis, analytics engineering and business intelligence projects
+  🌱 Currently learning Deep Learning with PyTorch
   <br>
   📫 How to reach me: <a href="mailto:edwinandresmejiamarin@gmail.com">edwinandresmejiamarin@gmail.com</a> · <a href="mailto:edwin.mejia@utp.edu.co">edwin.mejia@utp.edu.co</a>
 </p>

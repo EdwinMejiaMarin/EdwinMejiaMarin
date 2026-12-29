@@ -4,7 +4,7 @@
 
 <h1 align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=61DAFB&center=true&vCenter=true&width=600&lines=Hello%2C+There!+%F0%9F%91%8B;I%27m+Edwin+Mej%C3%ADa;Data+Analyst+%7C+Data+Science;Turning+data+into+decisions+%F0%9F%93%8A" alt="Encabezado animado: Hello, There! I'm Edwin Mejía. Data Analyst | Data Science. Turning data into decisions.">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=61DAFB&center=true&vCenter=true&width=700&lines=Hola%2C+soy+Edwin+Mej%C3%ADa+%F0%9F%91%8B;Me+gusta+programar+y+la+astrof%C3%ADsica;An%C3%A1lisis+de+Datos+%C2%B7+Machine+Learning+%C2%B7+Ingenier%C3%ADa+de+Datos" alt="Hola, soy Edwin Mejía. Me gusta programar y la astrofísica. Análisis de Datos, Machine Learning, Ingeniería de Datos.">
   </a>
 </h1>
 
@@ -18,18 +18,15 @@
 <br>
 
 <p align="center">
-  Hola, soy <b>Edwin Mejía</b> — un entusiasta de <b>Data Analyst / Data Science</b> que convierte datos crudos en insights claros, pipelines confiables y dashboards listos para decidir.
+  Hola, soy <b>Edwin Mejía</b>.
+  <br>
+  Me gusta programar, la astrofísica, el análisis de datos, el machine learning y la ingeniería de datos.
   <br>
   <br>
-  🔭 Actualmente construyo proyectos de datos end-to-end con Python, SQL, dbt, Snowflake, Apache Airflow y Power BI
+  <b>Herramientas:</b> Python · pandas · SQL · PostgreSQL · MySQL · SQL Server · Snowflake · dbt · Apache Airflow · Power BI · scikit-learn · PyTorch · Docker · Git
   <br>
-  🌱 Actualmente exploro analítica asistida por IA: RAG y text-to-SQL con Gemini y OpenAI SDK
   <br>
-  💼 He construido proyectos de analítica de fraude, predicción de churn, e-commerce y ventas
-  <br>
-  💬 Pregúntame sobre Python, pandas, SQL, dbt, Apache Airflow, Snowflake, Power BI o machine learning
-  <br>
-  👯 Busco colaborar en proyectos de análisis de datos, analytics engineering y business intelligence
+  🌱 Actualmente aprendiendo Deep Learning con PyTorch
   <br>
   📫 Cómo contactarme: <a href="mailto:edwinandresmejiamarin@gmail.com">edwinandresmejiamarin@gmail.com</a> · <a href="mailto:edwin.mejia@utp.edu.co">edwin.mejia@utp.edu.co</a>
 </p>
