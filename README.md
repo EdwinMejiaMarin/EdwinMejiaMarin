@@ -26,7 +26,6 @@
   <b>Tools:</b> Python · pandas · SQL · PostgreSQL · MySQL · SQL Server · Snowflake · dbt · Apache Airflow · Power BI · scikit-learn · PyTorch · Docker · Git
   <br>
   <br>
-  🌱 Currently learning Deep Learning with PyTorch
   <br>
   📫 How to reach me: <a href="mailto:edwinandresmejiamarin@gmail.com">edwinandresmejiamarin@gmail.com</a> · <a href="mailto:edwin.mejia@utp.edu.co">edwin.mejia@utp.edu.co</a>
 </p>
